@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entrar | TriForge Tech</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a href="index.html" class="logo" style="position: fixed; top: 24px; left: 24px;">
+    <svg class="logo-mark" viewBox="0 0 64 64" fill="none">
+      <circle cx="32" cy="32" r="30" stroke="currentColor" stroke-width="2" fill="none" opacity="0.15"/>
+      <path d="M32 14 L42 26 L32 22 L22 26 Z" fill="currentColor"/>
+      <circle cx="32" cy="40" r="4" fill="currentColor"/>
+    </svg>
+    <span class="logo-text">TriForge<span>Tech</span></span>
+  </a>
+
+  <div class="auth-wrap">
+    <div class="auth-box">
+      <h1 class="auth-logo">Entrar</h1>
+      <p class="auth-sub">Acesso ao painel do TriForge Oficina</p>
+
+      <div class="notice">
+        <span class="notice-icon">!</span>
+        <div>
+          <strong>Sistema de autenticação em construção.</strong> Beta fechado, apenas clientes convidados no momento.
+        </div>
+      </div>
+
+      <form id="login-form">
+        <div class="form-group">
+          <label>E-mail</label>
+          <input type="email" required placeholder="seu@email.com">
+        </div>
+
+        <div class="form-group">
+          <label>Senha</label>
+          <input type="password" required placeholder="••••••••">
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center; margin-top: 16px;">
+          Entrar
+        </button>
+      </form>
+
+      <p style="text-align: center; margin-top: 24px; font-size: 13px; color: var(--text-dim);">
+        Não tem acesso? <a href="contato.html" style="color: var(--accent);">Pedir convite</a>
+      </p>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

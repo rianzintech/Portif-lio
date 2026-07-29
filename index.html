@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TriForge Tech</title>
+  <meta name="description" content="Construímos software sob medida. Resolvemos o problema primeiro, escolhemos a tecnologia depois.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <svg class="logo-mark" viewBox="0 0 64 64" fill="none">
+          <circle cx="32" cy="32" r="30" stroke="currentColor" stroke-width="2" fill="none" opacity="0.15"/>
+          <path d="M32 14 L42 26 L32 22 L22 26 Z" fill="currentColor"/>
+          <circle cx="32" cy="40" r="4" fill="currentColor"/>
+        </svg>
+        <span class="logo-text">TriForge<span>Tech</span></span>
+      </a>
+      <nav class="nav">
+        <a href="index.html#problemas">Problemas</a>
+        <a href="index.html#como">Como</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="contato.html" class="btn-cta">Falar conosco</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO — centrado em problema, não feature -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-tag">
+        <span class="hero-tag-dot"></span>
+        <span>Construindo software desde 2026</span>
+      </div>
+
+      <h1>
+        Software que resolve<br>
+        problema de verdade.<br>
+        <span class="accent">Não demo bonito.</span>
+      </h1>
+
+      <p class="hero-sub">
+        A gente constrói o sistema que falta na sua empresa. Automação, integração, painel interno — o que for. Cobramos por escopo, entregamos em semanas, mantemos o que a gente faz.
+      </p>
+
+      <div class="hero-actions">
+        <a href="contato.html" class="btn btn-primary">
+          Descrever meu problema
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#problemas" class="btn btn-ghost">Ver o que a gente resolve →</a>
+      </div>
+
+      <div class="hero-status">
+        <div class="hero-status-item">
+          <strong>Resposta em 24h</strong>
+          <span>útil, sem robô</span>
+        </div>
+        <div class="hero-status-item">
+          <strong>Escopo fechado</strong>
+          <span>antes de começar</span>
+        </div>
+        <div class="hero-status-item">
+          <strong>Código próprio</strong>
+          <span>sem template de R$ 29</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee">
+    <div class="marquee-inner">
+      <span>TypeScript</span>
+      <span>Next.js</span>
+      <span>React</span>
+      <span>Supabase</span>
+      <span>PostgreSQL</span>
+      <span>Tailwind</span>
+      <span>Claude API</span>
+      <span>Node.js</span>
+      <span>Vercel</span>
+      <span>Edge Functions</span>
+      <span>TypeScript</span>
+      <span>Next.js</span>
+      <span>React</span>
+      <span>Supabase</span>
+      <span>PostgreSQL</span>
+      <span>Tailwind</span>
+      <span>Claude API</span>
+      <span>Node.js</span>
+      <span>Vercel</span>
+      <span>Edge Functions</span>
+    </div>
+  </div>
+
+  <!-- PROBLEMAS REAIS — sem entregar a solução -->
+  <section id="problemas">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-eyebrow">// O que a gente resolve</div>
+        <h2 class="section-title">Problemas reais de empresas reais.</h2>
+        <p class="section-desc">Cada item abaixo é uma demanda que apareceu em conversa com cliente potencial. A solução a gente discute no orçamento — aqui só listamos o problema.</p>
+      </div>
+
+      <div class="solutions">
+        <div class="solution">
+          <div class="solution-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+          <h3>Processo manual repetitivo</h3>
+          <p>Funcionário passa 2h/dia fazendo a mesma coisa que um sistema faria em 5 minutos.</p>
+        </div>
+        <div class="solution">
+          <div class="solution-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
+          <h3>Dados em planilha solta</h3>
+          <p>Cliente, pedido, controle financeiro espalhado em 5 abas de Excel sem ninguém saber qual é a versão oficial.</p>
+        </div>
+        <div class="solution">
+          <div class="solution-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg></div>
+          <h3>Estoque que não fecha</h3>
+          <p>Sistema legado lento, sem visão real do que tem em loja. Compra o que já tem, falta o que devia ter.</p>
+        </div>
+        <div class="solution">
+          <div class="solution-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/></svg></div>
+          <h3>Site institucional travado</h3>
+          <p>Site feito em 2019 que ninguém sabe atualizar. Precisa de alguém que faça o site E mantenha.</p>
+        </div>
+        <div class="solution">
+          <div class="solution-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 14l4-4 4 4 5-5"/></svg></div>
+          <h3>Relatório que ninguém lê</h3>
+          <p>Dono recebe 30 páginas em PDF todo mês e não tem tempo de olhar. Quer ver o que importa na tela.</p>
+        </div>
+        <div class="solution">
+          <div class="solution-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div>
+          <h3>Sistemas que não conversam</h3>
+          <p>ERP não fala com loja virtual. Loja virtual não fala com contador. Tudo é digitado duas vezes.</p>
+        </div>
+        <div class="solution">
+          <div class="solution-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a10 10 0 1 0 10 10"/><path d="M12 6v6l4 2"/></svg></div>
+          <h3>Atendimento que perde cliente</h3>
+          <p>WhatsApp toca 200x por dia, ninguém responde em menos de 1h. Quer automatizar o primeiro contato.</p>
+        </div>
+        <div class="solution">
+          <div class="solution-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/></svg></div>
+          <h3>App que nunca fica pronto</h3>
+          <p>Tem ideia de app, orçou com agência grande, pediram R$ 80k e 6 meses. Quer orçamento honesto.</p>
+        </div>
+      </div>
+
+      <div style="text-align: center; margin-top: 32px;">
+        <a href="contato.html" class="btn btn-secondary">Seu problema não tá na lista? Conta pra gente →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMO TRABALHAMOS — transparência no processo -->
+  <section id="como" class="dark">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-eyebrow">// Como trabalhamos</div>
+        <h2 class="section-title">Sem surpresa no fim do projeto.</h2>
+        <p class="section-desc">Processo curto, transparente e com checkpoints. Você sabe onde está todo dia.</p>
+      </div>
+
+      <div class="process">
+        <div class="process-step">
+          <div class="process-num">01</div>
+          <h4>Diagnóstico</h4>
+          <p>30-60 min de conversa pra entender o problema. Sem proposta se não fizer sentido.</p>
+        </div>
+        <div class="process-step">
+          <div class="process-num">02</div>
+          <h4>Escopo escrito</h4>
+          <p>Documento com o que vai e o que não vai. Prazo, valor e entregáveis claros.</p>
+        </div>
+        <div class="process-step">
+          <div class="process-num">03</div>
+          <h4>Build iterativo</h4>
+          <p>Você vê o sistema rodando a cada 1-2 semanas. Feedback vira ajuste, não retrabalho.</p>
+        </div>
+        <div class="process-step">
+          <div class="process-num">04</div>
+          <h4>Handoff + suporte</h4>
+          <p>Deploy, treinamento e suporte por 30 dias. Depois, manutenção sob contrato separado.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPROMISSO — o que NÃO fazemos -->
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <div class="section-eyebrow">// Como a gente trabalha</div>
+        <h2 class="section-title">Direto ao ponto.</h2>
+        <p class="section-desc">Sem intermediário, sem repassar pra estagiário, sem template de R$ 29. Você fala com quem constrói.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- EQUIPE -->
+  <section class="dark">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-eyebrow">// Quem faz</div>
+        <h2 class="section-title">Três pessoas, sem intermediário.</h2>
+        <p class="section-desc">Cliente fala com quem constrói. Sem gerente de projeto, sem repasse.</p>
+      </div>
+
+      <div class="founders">
+        <div class="founder">
+          <div class="founder-head">
+            <div class="founder-avatar">RG</div>
+            <div class="founder-meta">
+              <div class="founder-name">Rian Gustavo</div>
+              <div class="founder-role">Produto & Tecnologia</div>
+            </div>
+          </div>
+          <p class="founder-bio">Visão técnica, arquitetura e IA. Decide como o sistema é construído.</p>
+        </div>
+
+        <div class="founder">
+          <div class="founder-head">
+            <div class="founder-avatar" style="background: rgba(14,165,233,0.08); color: #38bdf8; border-color: #0ea5e9;">IR</div>
+            <div class="founder-meta">
+              <div class="founder-name">Igor Rodrigues</div>
+              <div class="founder-role">Operações & Implantação</div>
+            </div>
+          </div>
+          <p class="founder-bio">Implantação, suporte e treinamento. Garante que funciona no cliente.</p>
+        </div>
+
+        <div class="founder">
+          <div class="founder-head">
+            <div class="founder-avatar" style="background: rgba(34,197,94,0.08); color: #22c55e; border-color: #22c55e;">AF</div>
+            <div class="founder-meta">
+              <div class="founder-name">Adrian Lucas</div>
+              <div class="founder-role">Comercial & Parcerias</div>
+            </div>
+          </div>
+          <p class="founder-bio">Relacionamento e vendas. Quem fecha e quem responde seu e-mail.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="container">
+      <h2>Tá com algum problema que ninguém resolve?</h2>
+      <p>Conta em 2-3 frases o que tá travando. A gente responde se faz sentido.</p>
+      <a href="contato.html" class="btn btn-primary">
+        Descrever o problema
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <svg class="logo-mark" viewBox="0 0 64 64" fill="none">
+              <circle cx="32" cy="32" r="30" stroke="currentColor" stroke-width="2" fill="none" opacity="0.15"/>
+              <path d="M32 14 L42 26 L32 22 L22 26 Z" fill="currentColor"/>
+              <circle cx="32" cy="40" r="4" fill="currentColor"/>
+            </svg>
+            <span class="logo-text">TriForge<span>Tech</span></span>
+          </a>
+          <p>Software sob medida. Construído em Dourados, MS.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navegar</h4>
+          <ul>
+            <li><a href="index.html#problemas">Problemas</a></li>
+            <li><a href="index.html#como">Como</a></li>
+            <li><a href="sobre.html">Sobre</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Empresa</h4>
+          <ul>
+            <li><a href="sobre.html">Sobre</a></li>
+            <li><a href="equipe.html">Equipe</a></li>
+            <li><a href="contato.html">Contato</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contato</h4>
+          <ul>
+            <li><a href="entrar.html">Entrar</a></li>
+            <li><a href="mailto:triforgetech001@gmail.com">triforgetech001@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>© 2026 TriForge Tech</div>
+        <div class="footer-status">
+          <span class="footer-status-dot"></span>
+          <span>sistemas operacionais</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
